@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "MCDN: Mask Centered Damage Net"
+authors:
+  - family-names: Kaplan
+    given-names: Adam
+  - family-names: Best
+    given-names: Eric
+repository-code: "https://github.com/MobileSensorLab/mcdn"
+preferred-citation:
+  type: article
+  title: "Mask Centered Damage Net: Building Damage Classification from Unitemporal sUAS Imagery and Footprint Priors"
+  authors:
+    - family-names: Kaplan
+      given-names: Adam
+    - family-names: Best
+      given-names: Eric
+  journal: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing"
+  year: 2026
+  doi: "10.1109/JSTARS.2026.3760695"

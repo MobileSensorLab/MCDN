@@ -11,6 +11,7 @@
 [![Checkpoints](https://img.shields.io/badge/%F0%9F%A4%97%20Checkpoints-MobileSensorLab%2FMCDN-FFD21E)](https://doi.org/10.57967/hf/10856)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-CRASAR%2FCRASAR--U--DROIDs-FFD21E)](https://huggingface.co/datasets/CRASAR/CRASAR-U-DROIDs)
 
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FJSTARS.2026.3760695-blue)](https://doi.org/10.1109/JSTARS.2026.3760695)
 [![License: AGPL v3](https://img.shields.io/badge/License-GNU%20AGPL%20v3-663366.svg?logo=gnu&logoColor=white)](./LICENSE.md)
 
 Mask Centered Damage Net (MCDN) is a **~33.5M**-parameter unitemporal structural damage classifier designed for use on sUAS orthomosaics, built on a 
@@ -217,6 +218,21 @@ runs in total. The matrix was trained as a SLURM job array: `scripts/cluster/mak
 and `config_resolved.yaml` are tracked in this repository under `outputs/ablation/<arm>/<holdout>/seed_<NN>/`; the weights are fetched as described above.
 
 ## Citation
+
+If you use MCDN, please cite its accompanying manuscript:
+
+> A. Kaplan and E. Best, "Mask Centered Damage Net: Building Damage Classification from Unitemporal sUAS Imagery and Footprint Priors," IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, early access, [Mon. Day], 2026, doi: 10.1109/JSTARS.2026.3760695.
+
+```bibtex
+@article{kaplan2026mcdn,
+  author  = {Kaplan, Adam and Best, Eric},
+  title   = {{Mask Centered Damage Net}: Building Damage Classification from Unitemporal {sUAS} Imagery and Footprint Priors},
+  journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  year    = {2026},
+  note    = {Early access},
+  doi     = {10.1109/JSTARS.2026.3760695}
+}
+```
 
 The accompanying manuscript, *Mask Centered Damage Net: Building Damage Classification from Unitemporal sUAS Imagery and Footprint Priors*
 (A. Kaplan and E. Best, Mobile Sensor Lab, University at Albany), is under review at IEEE JSTARS. Until it is published, please cite this repository and the

@@ -234,10 +234,6 @@ If you use MCDN, please cite its accompanying manuscript:
 }
 ```
 
-The accompanying manuscript, *Mask Centered Damage Net: Building Damage Classification from Unitemporal sUAS Imagery and Footprint Priors*
-(A. Kaplan and E. Best, Mobile Sensor Lab, University at Albany), is under review at IEEE JSTARS. Until it is published, please cite this repository and the
-Hugging Face model repository; a DOI and BibTeX entry will be added here on acceptance.
-
 ## License
 
 This project is licensed under the GNU Affero General Public License v3.0. Please see [LICENSE.md](LICENSE.md) for details.
